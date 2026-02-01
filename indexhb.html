@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Happy Birthday</title>
+
+<style>
+body{
+  background: linear-gradient(to bottom, #fff0f6, #fff8dc);
+  font-family: Arial;
+  text-align:center;
+}
+
+.card{
+  background:white;
+  width:70%;
+  margin:50px auto;
+  padding:20px;
+  border-radius:25px;
+}
+
+button{
+  margin:10px;
+  padding:12px 22px;
+  border:none;
+  border-radius:15px;
+  background:#ffb7c5;
+  cursor:pointer;
+}
+
+.cake{
+  font-size:80px;
+  animation: jump 1.5s infinite;
+}
+
+@keyframes jump{
+  50%{transform:translateY(-10px);}
+}
+</style>
+</head>
+
+<body>
+
+<div class="card">
+  <div class="cake">🎂</div>
+  <h1>Happy Birthday 💛</h1>
+
+  <button onclick="goNak()">NAKK!!</button>
+  <button onclick="location.href='taknak.html'">TAK NAK</button>
+</div>
+
+<script>
+function goNak(){
+  localStorage.setItem("play","yes");
+  location.href='nak.html';
+}
+</script>
+
+</body>
+</html>
